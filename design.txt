@@ -1,0 +1,33 @@
+1. Layout Architecture:
+
+Implement a Two-Column Layout: A fixed-width sidebar (approx. 64px - 250px) on the left and a scrollable main content area on the right.
+
+Use flex h-screen overflow-hidden on the parent container to prevent the whole page from scrolling.
+
+2. Sidebar (Navigation):
+
+Use Lucide Icons for navigation items: Discover (Compass), Lists (Layers), Saved Searches (Bookmark), and Dashboard (Layout).
+
+Add a user profile section at the bottom of the sidebar with a placeholder avatar and the name 'John Doe'.
+
+3. Data Table (The Core):
+
+Refactor the company list into a clean, modern table using a <div> grid or <table> element.
+
+Columns: Company Name (with URL below), Sector & Stage (with Lucide icons), Signals (as colored badges), Location (with MapPin icon), and Actions (Star/Plus/More).
+
+Use divide-y divide-slate-200 to separate rows clearly.
+
+4. TanStack Query Logic:
+
+While isLoading is true, render a Skeleton Screen (empty grey boxes with animate-pulse) that mimics the table row structure.
+
+Ensure the search bar at the top filters the data locally or triggers a refetch using the query key.
+
+5. Visual Polish:
+
+Use a 'Slate-50' background for the main area and 'White' for the table cards to create depth.
+
+Add hover states to table rows: hover:bg-slate-50 cursor-pointer.
+
+Also ensure that ux is clean 
